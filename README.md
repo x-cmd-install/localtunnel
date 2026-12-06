@@ -40,7 +40,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 22,508 · **Forks**: 1,566 · **Open issues**: 623 · **Contributors**: 35
+- **Stars**: 22,509 · **Forks**: 1,567 · **Open issues**: 623 · **Contributors**: 35
 
 ## Totals (cumulative)
 
@@ -50,12 +50,21 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-06 | 0 | 0 | 0 | 1 | 2 | 0 |
-| last180d | 2026-06-08 | 0 | 0 | 0 | 3 | 2 | 0 |
-| 360d | 2025-12-10 | 0 | 0 | 0 | 6 | 5 | 0 |
-| last720d | 2024-12-15 | 0 | 1 | 2 | 26 | 17 | 2 |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-09-07 | 0 | 0 | 0 | 1 | 2 | 0 |
+| last180d | 2026-06-09 | 0 | 0 | 0 | 3 | 2 | 0 |
+| 360d | 2025-12-11 | 0 | 0 | 0 | 6 | 5 | 0 |
+| last720d | 2024-12-16 | 0 | 1 | 2 | 26 | 17 | 2 |
+
+## Distribution status
+
+Reported by **5** distros on [repology.org](https://repology.org/project/localtunnel). **5** are ✅ on the latest upstream release, **0** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `2.0.2` | ✅ latest |
+| Nix unstable | `2.0.2` | ✅ latest |
 
 ## Improve this data
 
@@ -66,4 +75,4 @@ Install metadata for localtunnel lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:20:25Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:49:12Z._
